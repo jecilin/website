@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>jeci's Mehandi Studio</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#fff8f0;
+    color:#333;
+}
+
+header{
+    background:#6a1b1a;
+    color:white;
+    padding:20px 50px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+header h1{
+    font-size:30px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin-left:20px;
+    font-size:18px;
+}
+
+nav a:hover{
+    color:#ffd54f;
+}
+
+.hero{
+    height:500px;
+    background:linear-gradient(rgba(0,0,0,.5),rgba(0,0,0,.5)),
+    url("hero.jpg");                        
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    color:white;
+}
+
+.hero h2{
+    font-size:55px;
+}
+
+.hero p{
+    font-size:22px;
+    margin:20px 0;
+}
+
+.hero button{
+    padding:15px 35px;
+    border:none;
+    background:#ffd54f;
+    color:#000;
+    font-size:18px;
+    border-radius:30px;
+    cursor:pointer;
+}
+
+.hero button:hover{
+    background:white;
+}
+
+.about{
+    padding:60px;
+    text-align:center;
+}
+
+.about h2{
+    color:#6a1b1a;
+    margin-bottom:20px;
+}
+
+.services{
+    padding:60px;
+    background:#fbe9e7;
+}
+
+.services h2{
+    text-align:center;
+    margin-bottom:40px;
+    color:#6a1b1a;
+}
+
+.cards{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:30px;
+}
+
+.card{
+    width:280px;
+    background:white;
+    border-radius:10px;
+    overflow:hidden;
+    box-shadow:0 5px 15px rgba(0,0,0,.2);
+}
+
+.card img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+}
+
+.card h3{
+    padding:15px;
+    color:#6a1b1a;
+}
+
+.card p{
+    padding:0 15px 20px;
+}
+
+.gallery{
+    padding:60px;
+}
+
+.gallery h2{
+    text-align:center;
+    color:#6a1b1a;
+    margin-bottom:40px;
+}
+
+.gallery-images{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.gallery-images img{
+    width:100%;
+    height:250px;
+    object-fit:cover;
+    border-radius:10px;
+}
+
+.contact{
+    padding:60px;
+    background:#fbe9e7;
+}
+
+.contact h2{
+    text-align:center;
+    margin-bottom:30px;
+    color:#6a1b1a;
+}
+
+form{
+    max-width:600px;
+    margin:auto;
+}
+
+input,textarea{
+    width:100%;
+    padding:15px;
+    margin-bottom:15px;
+    border:1px solid #ccc;
+    border-radius:5px;
+}
+
+button.submit{
+    width:100%;
+    background:#6a1b1a;
+    color:white;
+    padding:15px;
+    border:none;
+    cursor:pointer;
+    font-size:18px;
+}
+
+footer{
+    background:#6a1b1a;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+<h1>Jeci's Mehandi Studio</h1>
+
+<nav>
+<a href="#">Home</a>
+<a href="#">About</a>
+<a href="#">Services</a>
+<a href="#">Gallery</a>
+<a href="#">Contact</a>
+</nav>
+
+</header>
+
+<section class="hero">
+<div>
+<h2>Beautiful Mehandi Designs</h2>
+<p>Bridal • Arabic • Traditional • Modern</p>
+<button>Book Now</button>
+</div>
+</section>
+
+<section class="about">
+<h2>About Us</h2>
+
+<p>
+Welcome to Jeci's Mehandi Studio. We specialize in bridal, Arabic,
+traditional, and customized mehandi designs for weddings,
+engagements, baby showers, festivals, and special occasions.
+Our experienced artists ensure elegant and long-lasting designs.
+</p>
+
+</section>
+
+<section class="services">
+
+<h2>Our Services</h2>
+
+<div class="cards">
+
+<div class="card">
+<img src="cover_02.jpg">
+<h3>Bridal Mehandi</h3>
+<p>Beautiful bridal mehandi with premium designs.</p>
+</div>
+
+<div class="card">
+<img src="images (2).jpg">
+<h3>Arabic Mehandi</h3>
+<p>Stylish Arabic mehandi for every occasion.</p>
+</div>
+
+</div class="card">
+<img src="images (1).jpg">
+<h3>Pakistani</h3>
+<p>Excellent pakistani mehandi forever.</p>
+</div>
+
+<div class="card">
+<img src="Arabic-Mehndi-Designs-for-Navratri.webp">
+<h3>Festival Mehandi</h3>
+<p>Perfect designs for Diwali, Eid, Karva Chauth & more.</p>
+</div>
+
+</section>
+
+<section class="gallery">
+
+<h2>Gallery</h2>
+
+<div class="gallery-images">
+
+<img src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=800&q=80">
+
+<img src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format&fit=crop&w=800&q=80">
+
+<img src="https://images.unsplash.com/photo-1521572267360-ee0c2909d518?auto=format&fit=crop&w=800&q=80">
+
+<img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=800&q=80">
+
+</div>
+
+</section>
+
+<section class="contact">
+
+<h2>Book an Appointment</h2>
+
+<form>
+
+<input type="text" placeholder="Your Name">
+
+<input type="email" placeholder="Email">
+
+<input type="tel" placeholder="Phone Number">
+
+<textarea rows="5" placeholder="Message"></textarea>
+
+<button class="submit">Send Booking</button>
+
+</form>
+
+</section>
+
+<footer>
+
+<p>© 2026 Jeci's Mehandi Studio | All Rights Reserved</p>
+
+</footer>
+
+</body>
+</html>
